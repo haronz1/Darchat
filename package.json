@@ -1,0 +1,35 @@
+{
+  "name": "darchat",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "haronz1",
+  "license": "ISC",
+  "dependencies": {
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
+    "nodemailer": "^11.1.0",
+    "socket.io": "^4.8.4"
+  },
+  "description": "DarChat Desktop",
+  "build": {
+    "appId": "com.darchat.app",
+    "productName": "DarChat",
+    "files": [
+      "main.js",
+      "package.json"
+    ],
+    "linux": {
+      "target": "deb",
+      "category": "Network"
+    }
+  },
+  "homepage": "https://darchat.local",
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
